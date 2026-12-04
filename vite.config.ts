@@ -2,7 +2,7 @@ import { fileURLToPath, URL } from "node:url";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 import { defineConfig, loadEnv, type Plugin } from "vite";
-import { DEFAULT_API_BASE_URL } from "./src/app/config/defaultApiBaseUrl";
+import { DEFAULT_API_BASE_URL } from "./src/app/config/defaultApiBaseUrl.ts";
 
 /**
  * Inyecta la Content Security Policy solo en el build:

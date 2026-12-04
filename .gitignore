@@ -8,6 +8,7 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # Diagnostic & coverage
+.vitest/
 node_modules
 dist
 dist-ssr
