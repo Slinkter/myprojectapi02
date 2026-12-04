@@ -1,5 +1,5 @@
 import { DocumentTextIcon } from "@heroicons/react/24/outline";
-import { Card, EmptyState } from "@/shared/ui";
+import { Card, EmptyState, Heading, Text } from "@/shared/ui";
 import type { Post } from "../model/postSchema";
 
 interface PostListProps {
@@ -13,15 +13,15 @@ export function PostList({ posts, title, emptyTitle }: PostListProps) {
 
   return (
     <section aria-labelledby="posts-title" className="space-y-4">
-      <h2 id="posts-title" className="px-2 text-2xl font-black tracking-tight text-slate-900 dark:text-white">
+      <Heading level={2} id="posts-title" className="px-2">
         {title}
-      </h2>
+      </Heading>
       <ul className="grid gap-4 sm:grid-cols-2">
         {posts.map((post) => (
           <li key={post.id}>
             <Card as="article" className="flex h-full flex-col p-5">
-              <h3 className="mb-3 line-clamp-2 font-bold text-slate-900 dark:text-white">{post.title}</h3>
-              <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">{post.body}</p>
+              <Heading level={3} size="md" className="mb-3 line-clamp-2">{post.title}</Heading>
+              <Text tone="muted" size="sm">{post.body}</Text>
             </Card>
           </li>
         ))}

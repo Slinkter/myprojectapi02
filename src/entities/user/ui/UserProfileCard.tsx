@@ -1,5 +1,5 @@
 import { BriefcaseIcon, EnvelopeIcon, GlobeAltIcon, MapPinIcon, UserIcon } from "@heroicons/react/24/outline";
-import { Card } from "@/shared/ui";
+import { Card, Heading } from "@/shared/ui";
 import type { User } from "../model/userSchema";
 import { ContactField } from "./ContactField";
 import { USER_TEXTS } from "./texts";
@@ -9,13 +9,13 @@ export function UserProfileCard({ user }: { user: User }) {
 
   return (
     <Card as="article">
-      <header className="flex flex-col items-center gap-4 bg-gradient-to-br from-blue-700 via-blue-600 to-indigo-700 p-6 text-center text-white lg:flex-row lg:text-left">
-        <span className="rounded-2xl border border-white/30 bg-white/20 p-2.5">
+      <header className="flex flex-col items-center gap-4 bg-linear-to-br from-brand-from via-brand-via to-brand-to p-6 text-center text-on-brand lg:flex-row lg:text-left">
+        <span className="rounded-control border border-on-brand/30 bg-on-brand/20 p-2.5">
           <UserIcon className="h-12 w-12" aria-hidden="true" />
         </span>
         <div className="min-w-0">
-          <h2 className="break-words text-2xl font-black leading-tight tracking-tight">{user.name}</h2>
-          <p className="mt-1 font-medium text-blue-50">@{user.username}</p>
+          <Heading level={2} className="text-on-brand">{user.name}</Heading>
+          <p className="mt-1 font-medium text-on-brand-muted">@{user.username}</p>
         </div>
       </header>
 

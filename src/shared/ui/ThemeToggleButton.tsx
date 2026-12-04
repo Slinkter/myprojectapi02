@@ -1,5 +1,6 @@
 import { MoonIcon, SunIcon } from "@heroicons/react/24/outline";
 import { useTheme } from "../hooks/useTheme";
+import { Button } from "./Button";
 
 interface ThemeToggleButtonProps {
   toLightLabel: string;
@@ -11,13 +12,14 @@ export function ThemeToggleButton({ toLightLabel, toDarkLabel }: ThemeToggleButt
   const Icon = isDark ? SunIcon : MoonIcon;
 
   return (
-    <button
-      type="button"
+    <Button
+      variant="ghost"
+      size="icon"
       onClick={toggleTheme}
       aria-label={isDark ? toLightLabel : toDarkLabel}
-      className="glass flex h-11 w-11 items-center justify-center rounded-full text-slate-700 transition-transform active:scale-95 dark:text-blue-300"
+      className="glass rounded-full dark:text-accent"
     >
       <Icon key={String(isDark)} className="h-5 w-5 animate-in zoom-in-50 duration-500" aria-hidden="true" />
-    </button>
+    </Button>
   );
 }

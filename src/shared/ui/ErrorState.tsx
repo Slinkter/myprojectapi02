@@ -1,6 +1,7 @@
 import { ExclamationTriangleIcon } from "@heroicons/react/24/outline";
 import { cn } from "../lib/cn";
 import { Button } from "./Button";
+import { Heading, Text } from "./Typography";
 
 interface ErrorStateProps {
   title: string;
@@ -12,12 +13,12 @@ interface ErrorStateProps {
 
 export function ErrorState({ title, message, retryLabel, onRetry, className }: ErrorStateProps) {
   return (
-    <div role="alert" className={cn("glass animate-in fade-in rounded-3xl p-8 text-center duration-300", className)}>
-      <ExclamationTriangleIcon aria-hidden="true" className="mx-auto mb-4 h-12 w-12 text-red-700 dark:text-red-300" />
-      <h2 className="mb-2 text-xl font-bold text-red-800 dark:text-red-300">{title}</h2>
-      <p className="mb-6 font-medium leading-relaxed text-red-800 dark:text-red-200">{message}</p>
+    <div role="alert" className={cn("glass animate-in fade-in rounded-card p-8 text-center duration-300", className)}>
+      <ExclamationTriangleIcon aria-hidden="true" className="mx-auto mb-4 h-12 w-12 text-danger-content" />
+      <Heading level={2} size="lg" className="mb-2 text-danger-content">{title}</Heading>
+      <Text tone="danger" className="mb-6 font-medium">{message}</Text>
       {onRetry && retryLabel && (
-        <Button onClick={onRetry} className="mx-auto bg-red-700 hover:bg-red-800 dark:bg-red-700 dark:hover:bg-red-600">
+        <Button variant="danger" onClick={onRetry} className="mx-auto">
           {retryLabel}
         </Button>
       )}

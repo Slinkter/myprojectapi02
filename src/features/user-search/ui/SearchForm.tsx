@@ -44,7 +44,7 @@ export function SearchForm({ onSearch, isLoading = false, initialValue }: Search
       <p
         id="user-query-hint"
         aria-live="polite"
-        className={cn("mt-3 min-h-5 text-center text-sm font-medium", hasError ? "text-red-700 dark:text-red-300" : "text-slate-600 dark:text-slate-300")}
+        className={cn("mt-3 min-h-5 text-center text-sm font-medium", hasError ? "text-danger-content" : "text-content-muted")}
       >
         {hint}
       </p>

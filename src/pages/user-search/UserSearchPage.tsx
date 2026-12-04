@@ -1,6 +1,6 @@
 import { SearchForm } from "@/features/user-search";
 import { useUserProfile } from "@/features/user-profile";
-import { ErrorState, NotFoundState, StateBoundary } from "@/shared/ui";
+import { ErrorState, Heading, NotFoundState, StateBoundary, Text } from "@/shared/ui";
 import { UserProfileView, UserProfileViewSkeleton } from "@/widgets/user-profile-view";
 import { ERROR_MESSAGES, PAGE_TEXTS } from "./texts";
 
@@ -12,10 +12,10 @@ export function UserSearchPage() {
   return (
     <>
       <div className="mb-10 text-center">
-        <h1 className="mb-3 text-[length:var(--text-display)] font-extrabold leading-tight tracking-tight text-slate-900 dark:text-white">
+        <Heading level={1} size="display" className="mb-3">
           {PAGE_TEXTS.title}
-        </h1>
-        <p className="mx-auto max-w-2xl text-lg leading-relaxed text-slate-700 dark:text-slate-300">{PAGE_TEXTS.subtitle}</p>
+        </Heading>
+        <Text tone="muted" size="lg" className="mx-auto max-w-2xl">{PAGE_TEXTS.subtitle}</Text>
       </div>
 
       <SearchForm onSearch={search} isLoading={status === "loading"} initialValue={INITIAL_QUERY} />
