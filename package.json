@@ -13,7 +13,9 @@
         "test": "vitest run",
         "test:watch": "vitest",
         "test:ui": "vitest --ui",
-        "test:coverage": "vitest run --coverage"
+        "test:coverage": "vitest run --coverage",
+        "plan:status": "node scripts/planProgress.mjs",
+        "plan:watch": "node scripts/planProgress.mjs --watch"
     },
     "dependencies": {
         "@heroicons/react": "^2.2.0",
