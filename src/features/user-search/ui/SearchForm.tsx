@@ -32,6 +32,9 @@ export function SearchForm({ onSearch, isLoading = false, initialValue }: Search
           hasError={hasError}
           aria-describedby={hint ? "user-query-hint" : undefined}
           autoComplete="off"
+          autoCapitalize="none"
+          spellCheck={false}
+          enterKeyHint="search"
         />
         <Button type="submit" disabled={!canSubmit} isLoading={isLoading} loadingLabel={SEARCH_TEXTS.loading}>
           <MagnifyingGlassIcon className="h-5 w-5" aria-hidden="true" />

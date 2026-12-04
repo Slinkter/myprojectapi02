@@ -3,4 +3,5 @@ export const USER_TEXTS = {
   website: "Sitio web",
   company: "Empresa",
   address: "Dirección",
+  newTab: "(se abre en una pestaña nueva)",
 } as const;

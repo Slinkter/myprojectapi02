@@ -1,7 +1,7 @@
 {
     "name": "myprojectapi02",
     "private": true,
-    "version": "0.0.0",
+    "version": "3.0.0",
     "type": "module",
     "scripts": {
         "dev": "vite",
@@ -51,5 +51,6 @@
         "vite": "^5.4.21",
         "vitest": "^2.1.9"
     },
-    "packageManager": "pnpm@12.23.0"
+    "packageManager": "pnpm@12.23.0",
+    "license": "MIT"
 }

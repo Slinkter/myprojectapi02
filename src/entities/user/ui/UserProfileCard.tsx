@@ -21,7 +21,7 @@ export function UserProfileCard({ user }: { user: User }) {
 
       <div className="grid grid-cols-1 gap-4 p-6 sm:grid-cols-2 lg:grid-cols-1">
         <ContactField icon={EnvelopeIcon} label={USER_TEXTS.email} value={user.email} href={`mailto:${user.email}`} />
-        <ContactField icon={GlobeAltIcon} label={USER_TEXTS.website} value={user.website} href={`https://${user.website}`} />
+        <ContactField icon={GlobeAltIcon} label={USER_TEXTS.website} value={user.website} href={`https://${user.website}`} newTabHint={USER_TEXTS.newTab} />
         <ContactField icon={BriefcaseIcon} label={USER_TEXTS.company} value={company.name} detail={company.catchPhrase} />
         <ContactField
           icon={MapPinIcon}
