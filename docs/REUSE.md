@@ -1,7 +1,7 @@
 # Reutilizar en otro proyecto
 
 ## 1. Copiar el núcleo
-Copia `src/shared/` e instala: `react`, `@reduxjs/toolkit`, `react-redux`, `immer`, `clsx`, `tailwind-merge`, `@heroicons/react`, `tailwindcss`, `tw-animate-css`. Configura el alias `@/`.
+Copia `src/shared/` e instala: `react`, `@reduxjs/toolkit`, `react-redux`, `immer`, `clsx`, `tailwind-merge`, `@heroicons/react`, `tailwindcss`, `tw-animate-css` (probado con React 19). Configura el alias `@/`.
 
 En tu CSS define lo que la UI espera (ver `src/app/styles/index.css`): la variante `dark`, la utilidad `glass` con sus variables y la animación `shimmer`.
 

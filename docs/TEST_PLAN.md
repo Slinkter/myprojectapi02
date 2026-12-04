@@ -9,7 +9,7 @@
 
 - Dobles: `src/test/fakes.ts` (`createFakeHttp`); no se mockean módulos.
 - Umbral de cobertura: 80 % en `shared/lib`, `shared/api` y `model/` (se exige en CI).
-- `src/test/setup.ts` sustituye `localStorage` (Node 26 define uno vacío) y `matchMedia`.
+- `src/test/setup.ts` sustituye `matchMedia`, que jsdom no implementa.
 
 ## Pendiente
 Pruebas E2E (Playwright), accesibilidad automatizada (axe) y medición de contraste y Core Web Vitals.

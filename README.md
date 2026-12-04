@@ -4,11 +4,11 @@ Buscador de usuarios con su perfil y publicaciones, sobre la API pública [JSONP
 
 ## Stack
 
-React 18 · TypeScript 6 · Vite 5 · Redux Toolkit 2 · Tailwind CSS 4 · Zod 4 · Vitest 2
+React 19 · TypeScript 6 · Vite 8 · Redux Toolkit 2 · Tailwind CSS 4 · Zod 4 · Vitest 5 · ESLint 10
 
 ## Inicio rápido
 
-Requisitos: Node.js 22 o superior y pnpm (la versión está fijada en `packageManager`).
+Requisitos: Node.js 22.22.2 o superior y pnpm (la versión está fijada en `packageManager`).
 
 ```bash
 pnpm install

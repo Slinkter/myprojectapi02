@@ -14,6 +14,13 @@
 
 Un solo test: `pnpm vitest run src/test/features/loadProfile.test.ts -t "username"`.
 
+## Versiones
+Node >= 22.22.2 (`engines`, lo exige jsdom). TypeScript se mantiene en 6.0 hasta que typescript-eslint admita la 7; `@types/node` sigue la versión de Node del CI.
+
+`pnpm-workspace.yaml` deniega enlazar los skills de agente que trae `@reduxjs/toolkit`; cámbialo solo tras revisarlos.
+
+Después de instalar o actualizar dependencias, reinicia `pnpm dev`.
+
 ## Entorno
 `VITE_API_BASE_URL` (opcional). Por defecto, `src/app/config/defaultApiBaseUrl.ts`. La CSP del build permite conectar solo con ese origen.
 

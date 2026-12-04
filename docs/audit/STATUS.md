@@ -8,7 +8,7 @@ Revisado el 2026-12-04 sobre la rama `refactor/typescript-core`. Los reportes `0
 | ID | Sev. | Estado | Evidencia o motivo |
 | --- | --- | --- | --- |
 | A-01 | Alto | ✅ | Un orquestador (`useUserProfile`); test de peticiones únicas |
-| A-02 | Alto | ✅ | `user` y `post` independientes; límites en `.eslintrc.cjs` |
+| A-02 | Alto | ✅ | `user` y `post` independientes; límites en `eslint.config.js` |
 | A-03 | Alto | ✅ | Un solo mapeo en repositorios; tipos TS |
 | A-04 | Alto | ✅ | `app/config/env.ts` |
 | A-05 | Alto | ✅ | Sin búsqueda en hover; test en `SearchForm` |

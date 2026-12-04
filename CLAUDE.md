@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
-Package manager is **pnpm**, pinned in `packageManager` (CI uses Node 22).
+Package manager is **pnpm**, pinned in `packageManager` (CI uses Node 22; `engines` requires >=22.22.2).
 
 - `pnpm dev` — Vite dev server (base path `/myprojectapi02/`)
 - `pnpm check` — lint, typecheck, tests, build
@@ -14,7 +14,7 @@ Package manager is **pnpm**, pinned in `packageManager` (CI uses Node 22).
 
 ## Architecture
 
-TypeScript SPA using Feature-Sliced Design: `app → pages → widgets → features → entities → shared`. ESLint `no-restricted-imports` (`.eslintrc.cjs`) enforces downward-only imports and public `index.ts` access; inside a slice use relative paths.
+TypeScript SPA using Feature-Sliced Design: `app → pages → widgets → features → entities → shared`. ESLint `no-restricted-imports` (`eslint.config.js`, ESLint 10 flat config, without `eslint-plugin-react`) enforces downward-only imports and public `index.ts` access; inside a slice use relative paths.
 
 - Composition root: `src/app/dependencies.ts` builds `createHttpClient` + repositories; the store passes them to thunks as `extraArgument`.
 - Async state: `shared/lib/createAsyncResource` (thunk + reducer + selector, latest request wins). Don't hand-write slices.

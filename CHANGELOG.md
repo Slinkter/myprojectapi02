@@ -2,6 +2,17 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y [SemVer](https://semver.org/lang/es/).
 
+## [3.1.0] - 2026-12-04
+
+### Cambiado
+- React 19, Vite 8, Vitest 5, jsdom 31, ESLint 10 (configuración plana), pnpm 12.26 y menores al día.
+- Requiere Node >= 22.22.2.
+
+### Eliminado
+- `eslint-plugin-react`, `.eslintrc.cjs` y el `localStorage` simulado de los tests.
+
+---
+
 ## [3.0.0] - 2026-12-04
 
 ### Cambiado
