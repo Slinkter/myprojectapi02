@@ -22,6 +22,10 @@ TypeScript SPA using Feature-Sliced Design: `app → pages → widgets → featu
 - `shared/` must stay domain-free with no visible text (it is meant to be copied to other projects); UI strings live in each slice's `texts.ts`. Errors are `AppError` codes translated by the page.
 - Production build injects a CSP (`vite.config.ts`); `app/config/zod.ts` sets `jitless` and must stay the first import in `main.tsx`.
 
+## Design system
+
+Tokens in `src/shared/ui/styles/tokens.css`. Use semantic utilities (`bg-canvas`, `text-content`, `border-line-control`…), never palette classes (a test fails). New text-size/radius/shadow tokens must be registered in `shared/lib/cn.ts`. Dev-only catalog: `/myprojectapi02/design-system.html`. See `docs/DESIGN_SYSTEM.md`.
+
 ## Tests
 
 In `src/test/`, injecting `createFakeHttp` (`src/test/fakes.ts`) instead of `vi.mock`.

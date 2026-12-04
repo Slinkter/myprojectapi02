@@ -1,6 +1,6 @@
 # Documento de requisitos de arquitectura (ARD)
 
-Versión 3.1.0 · 2026-12-04
+Versión 3.2.0 · 2026-12-04
 
 ## 1. Objetivo
 Una SPA pequeña que sirva de referencia: fácil de entender, de probar y de copiar a otros proyectos.

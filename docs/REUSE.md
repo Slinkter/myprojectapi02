@@ -3,7 +3,7 @@
 ## 1. Copiar el núcleo
 Copia `src/shared/` e instala: `react`, `@reduxjs/toolkit`, `react-redux`, `immer`, `clsx`, `tailwind-merge`, `@heroicons/react`, `tailwindcss`, `tw-animate-css` (probado con React 19). Configura el alias `@/`.
 
-En tu CSS define lo que la UI espera (ver `src/app/styles/index.css`): la variante `dark`, la utilidad `glass` con sus variables y la animación `shimmer`.
+En tu CSS, después de `tailwindcss` y `tw-animate-css`, importa `shared/ui/styles/index.css`: trae tokens, variante `dark`, `glass` y `shimmer`. Ver [DESIGN_SYSTEM](DESIGN_SYSTEM.md).
 
 ## 2. Qué trae
 
@@ -13,7 +13,7 @@ En tu CSS define lo que la UI espera (ver `src/app/styles/index.css`): la varian
 | `createAsyncResource({ name, loader })` | Estado asíncrono sin escribir slices |
 | `AppError`, `serializeError` | Errores independientes del transporte |
 | `cn`, `normalizeText`, `useTheme` | Utilidades |
-| `Button`, `Input`, `Card`, `StateBoundary`, `ErrorState`, `NotFoundState`, `EmptyState`, `ErrorBoundary`… | UI sin textos fijos |
+| `Button`, `Input`, `Card`, `Heading`, `Text`, `TextLink`, `Skeleton`, `StateBoundary`, `ErrorState`, `NotFoundState`, `EmptyState`, `ErrorBoundary`… | UI sin textos fijos |
 
 ## 3. Añadir un recurso
 

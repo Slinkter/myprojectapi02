@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { cn } from "@/shared/lib";
-import { Button, Heading, TextLink } from "@/shared/ui";
+import { Button, Heading, Text, TextLink } from "@/shared/ui";
 
 describe("Button", () => {
   it("es primary, de tipo button, por defecto", () => {
@@ -36,6 +36,13 @@ describe("Heading y TextLink", () => {
     );
     expect(screen.getByRole("link", { name: "correo" })).not.toHaveAttribute("target");
     expect(screen.getByRole("link", { name: "web (pestaña nueva)" })).toHaveAttribute("rel", "noopener noreferrer");
+  });
+});
+
+describe("Text", () => {
+  it.each(["sm", "base", "lg"] as const)("conserva el interlineado con size %s", (size) => {
+    render(<Text size={size}>párrafo</Text>);
+    expect(screen.getByText("párrafo")).toHaveClass(`text-${size}`, "leading-relaxed", "text-content");
   });
 });
 

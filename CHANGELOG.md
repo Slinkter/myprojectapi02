@@ -2,6 +2,17 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y [SemVer](https://semver.org/lang/es/).
 
+## [3.2.0] - 2026-12-04
+
+### Añadido
+- Design system: tokens semánticos, variantes de `Button`, `Heading`, `Text`, `TextLink`, `Skeleton`, catálogo de desarrollo y `docs/DESIGN_SYSTEM.md`.
+- Tests de contraste AA y de uso de tokens.
+
+### Cambiado
+- Componentes migrados a tokens; ajustes de color para cumplir contraste.
+
+---
+
 ## [3.1.0] - 2026-12-04
 
 ### Cambiado

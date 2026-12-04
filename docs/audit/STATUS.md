@@ -1,6 +1,6 @@
 # Estado de los hallazgos de la auditoría 360°
 
-Revisado el 2026-12-04 sobre la rama `refactor/typescript-core`. Los reportes `00`–`14` describen el estado **anterior** y se conservan sin cambios.
+Revisado el 2026-12-04 sobre la rama `feat/design-system`. Los reportes `00`–`14` describen el estado **anterior** y se conservan sin cambios.
 
 ✅ cerrado · 🟡 parcial · ⬜ pendiente
 
@@ -44,8 +44,8 @@ Revisado el 2026-12-04 sobre la rama `refactor/typescript-core`. Los reportes `0
 | UI-02 | Alto | ✅ | `tw-animate-css` |
 | UI-03 | Alto | ✅ | Variables de `glass` por tema |
 | UI-04 | Medio | ✅ | Skeletons rehechos con modo oscuro |
-| UI-05 | Medio | 🟡 | Reintento usa `Button`; el botón de tema es propio |
-| UI-06 | Medio | 🟡 | Radios unificados en tarjetas; `Typography` solo en contacto |
+| UI-05 | Medio | ✅ | Todos los botones usan `Button` y sus variantes |
+| UI-06 | Medio | ✅ | Radios por token y títulos y textos con `Heading` y `Text` |
 | UI-07 | Bajo | ✅ | Heroicons en lugar de emojis |
 
 ## Diseño web (`09`)
@@ -67,7 +67,7 @@ Revisado el 2026-12-04 sobre la rama `refactor/typescript-core`. Los reportes `0
 | CW-03 | Crítico | ✅ | Control falso eliminado |
 | CW-04 | Alto | ✅ | `h1` |
 | CW-05 | Alto | ✅ | `<form>` y `aria-invalid` (test) |
-| CW-06 | Alto | 🟡 | Foco visible restaurado y colores reforzados; contraste no medido con herramienta |
+| CW-06 | Alto | 🟡 | Pares de tokens opacos con contraste AA probado y foco visible; las superficies translúcidas (`glass`) no se miden |
 | CW-09 | Alto | ✅ | `public/favicon.svg` (200 en preview) |
 | CW-10 | Alto | ✅ | Sin rutas inexistentes |
 | CW-12 | Alto | ✅ | Ver UX-05 |
@@ -85,7 +85,7 @@ Revisado el 2026-12-04 sobre la rama `refactor/typescript-core`. Los reportes `0
 | MOB-02 | Alto | ✅ | Un contenedor; sin scroll horizontal a 320 px |
 | MOB-03 | Alto | ✅ | `min-h-dvh` |
 | MOB-04 | Alto | ✅ | Título con `clamp()` |
-| MOB-05 | Medio | 🟡 | Controles principales ≥ 44 px; enlaces de contacto en línea |
+| MOB-05 | Medio | ✅ | `TextLink` y botones ≥ 44 px |
 | MOB-06 | Medio | ✅ | Espaciado simplificado |
 | MOB-07 | Bajo | ✅ | `enterKeyHint`, `autoCapitalize`, `spellCheck` |
 

@@ -43,7 +43,8 @@ type BodyTextProps = TextProps & {
 };
 
 export function Text({ tone = "default", size = "base", className, children }: BodyTextProps) {
-  return <p className={cn("leading-relaxed", TEXT_TONES[tone], TEXT_SIZES[size], className)}>{children}</p>;
+  // El tamaño va primero: si fuera después, tailwind-merge descartaría el interlineado.
+  return <p className={cn(TEXT_SIZES[size], "leading-relaxed", TEXT_TONES[tone], className)}>{children}</p>;
 }
 
 export function Label({ children, className }: TextProps) {

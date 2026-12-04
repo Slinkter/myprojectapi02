@@ -15,8 +15,11 @@ F8 Servidor y menores             ███████████████�
 F9 Vite 8 y Vitest 5              ████████████████████ 100% (2/2)
 F10 React 19 y ESLint 10          ████████████████████ 100% (4/4)
 F11 Documentación y verificación  ████████████████████ 100% (4/4)
+F12 Tokens                        ████████████████████ 100% (3/3)
+F13 Componentes                   ████████████████████ 100% (4/4)
+F14 Catálogo y documentación      ████████████████████ 100% (4/4)
 
-TOTAL                             ███████████████████░  98% (49/50)  ⚠ 1 bloqueada(s)
+TOTAL                             ███████████████████░  98% (60/61)  ⚠ 1 bloqueada(s)
 ```
 
 Detalle y bitácora de cada fase: [`phases/`](./phases/).

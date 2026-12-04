@@ -36,6 +36,7 @@ src/
 | --- | --- |
 | [ARD](docs/ARD.md) | Requisitos y vistas de arquitectura |
 | [ADR](docs/adr/) | Decisiones y sus consecuencias |
+| [Design system](docs/DESIGN_SYSTEM.md) | Tokens, componentes y catálogo |
 | [SRS](docs/SRS.md) | Requisitos funcionales y no funcionales |
 | [SDD](docs/SDD.md) | Diseño y contratos |
 | [Convenciones](docs/CONVENTIONS.md) | Nombres, capas, estilo |
