@@ -8,6 +8,7 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # Diagnostic & coverage
+.vitest/
 node_modules
 dist
 dist-ssr
@@ -41,9 +42,15 @@ Thumbs.db
 .agent/
 .agents/
 .gemini/
-.claude/
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
+!.claude/skills/
 *GEMINI*.md
 *AGENTS*.md
 *QWEN*.md
 *prompt*.md
 *PROMPT*.md
+
+# Documentación versionada (excepciones a los patrones anteriores)
+!docs/audit/**

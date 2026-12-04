@@ -1,0 +1,3 @@
+/* Entrada del design system. Requiere `tailwindcss` y `tw-animate-css` importados antes. */
+@import "./tokens.css";
+@import "./base.css";

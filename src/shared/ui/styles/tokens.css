@@ -1,0 +1,120 @@
+/*
+ * Tokens del design system. Los valores `--ds-*` cambian con el tema;
+ * `@theme` los expone como utilidades de Tailwind (bg-canvas, text-content…).
+ * Los colores comprobados por el test de contraste deben escribirse en hex.
+ */
+
+@layer base {
+    :root {
+        --ds-canvas: #f8fafc;
+        --ds-surface: #ffffff;
+        --ds-line: #e2e8f0;
+        --ds-line-control: #62748e;
+        --ds-line-danger: #c10007;
+        --ds-content: #0f172b;
+        --ds-content-muted: #45556c;
+        --ds-primary: #0f172b;
+        --ds-primary-hover: #1d293d;
+        --ds-on-primary: #ffffff;
+        --ds-secondary: #e2e8f0;
+        --ds-secondary-hover: #cbd5e1;
+        --ds-on-secondary: #0f172b;
+        --ds-danger: #c10007;
+        --ds-danger-hover: #9f0712;
+        --ds-on-danger: #ffffff;
+        --ds-danger-content: #9f0712;
+        --ds-accent: #1447e6;
+        --ds-accent-solid: #1447e6;
+        --ds-on-accent: #ffffff;
+        --ds-focus: #155dfc;
+        --ds-skeleton: #e2e8f0;
+        --ds-disabled: #e2e8f0;
+        --ds-on-disabled: #45556c;
+        --ds-brand-from: #1447e6;
+        --ds-brand-via: #155dfc;
+        --ds-brand-to: #432dd7;
+        --ds-on-brand: #ffffff;
+        --ds-on-brand-muted: #eff6ff;
+        --ds-glass: rgb(255 255 255 / 0.85);
+        --ds-glass-line: rgb(148 163 184 / 0.35);
+        --ds-glass-shadow: 0 12px 40px rgb(31 38 135 / 0.15);
+        color-scheme: light;
+    }
+
+    :root.dark {
+        --ds-canvas: #020618;
+        --ds-surface: #0f172b;
+        --ds-line: #1d293d;
+        --ds-line-control: #62748e;
+        --ds-line-danger: #ff6467;
+        --ds-content: #ffffff;
+        --ds-content-muted: #cbd5e1;
+        --ds-primary: #155dfc;
+        --ds-primary-hover: #1447e6;
+        --ds-on-primary: #ffffff;
+        --ds-secondary: #314158;
+        --ds-secondary-hover: #45556c;
+        --ds-on-secondary: #ffffff;
+        --ds-danger: #c10007;
+        --ds-danger-hover: #9f0712;
+        --ds-on-danger: #ffffff;
+        --ds-danger-content: #ffa2a2;
+        --ds-accent: #8ec5ff;
+        --ds-accent-solid: #1447e6;
+        --ds-on-accent: #ffffff;
+        --ds-focus: #51a2ff;
+        --ds-skeleton: #314158;
+        --ds-disabled: #1d293d;
+        --ds-on-disabled: #90a1b9;
+        --ds-glass: rgb(15 23 42 / 0.85);
+        --ds-glass-line: rgb(148 163 184 / 0.2);
+        --ds-glass-shadow: 0 12px 40px rgb(0 0 0 / 0.4);
+        color-scheme: dark;
+    }
+}
+
+@theme inline {
+    --color-canvas: var(--ds-canvas);
+    --color-surface: var(--ds-surface);
+    --color-line: var(--ds-line);
+    --color-line-control: var(--ds-line-control);
+    --color-line-danger: var(--ds-line-danger);
+    --color-content: var(--ds-content);
+    --color-content-muted: var(--ds-content-muted);
+    --color-primary: var(--ds-primary);
+    --color-primary-hover: var(--ds-primary-hover);
+    --color-on-primary: var(--ds-on-primary);
+    --color-secondary: var(--ds-secondary);
+    --color-secondary-hover: var(--ds-secondary-hover);
+    --color-on-secondary: var(--ds-on-secondary);
+    --color-danger: var(--ds-danger);
+    --color-danger-hover: var(--ds-danger-hover);
+    --color-on-danger: var(--ds-on-danger);
+    --color-danger-content: var(--ds-danger-content);
+    --color-accent: var(--ds-accent);
+    --color-accent-solid: var(--ds-accent-solid);
+    --color-on-accent: var(--ds-on-accent);
+    --color-focus: var(--ds-focus);
+    --color-skeleton: var(--ds-skeleton);
+    --color-disabled: var(--ds-disabled);
+    --color-on-disabled: var(--ds-on-disabled);
+    --color-brand-from: var(--ds-brand-from);
+    --color-brand-via: var(--ds-brand-via);
+    --color-brand-to: var(--ds-brand-to);
+    --color-on-brand: var(--ds-on-brand);
+    --color-on-brand-muted: var(--ds-on-brand-muted);
+}
+
+/* Si añades un nombre aquí, regístralo también en `shared/lib/cn.ts`. */
+@theme {
+    --font-sans: "Inter Variable", Inter, system-ui, sans-serif;
+    --text-display: clamp(2rem, 1.2rem + 4vw, 4rem);
+    --radius-control: 0.75rem;
+    --radius-card: 1.5rem;
+    --animate-shimmer: shimmer 2s infinite ease-in-out;
+
+    @keyframes shimmer {
+        from { transform: translateX(-100%); }
+        to { transform: translateX(100%); }
+    }
+}

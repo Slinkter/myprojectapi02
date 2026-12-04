@@ -1,9 +1,49 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
+Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y [SemVer](https://semver.org/lang/es/).
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## [3.2.0] - 2026-12-04
+
+### Añadido
+- Design system: tokens semánticos, variantes de `Button`, `Heading`, `Text`, `TextLink`, `Skeleton`, catálogo de desarrollo y `docs/DESIGN_SYSTEM.md`.
+- Tests de contraste AA y de uso de tokens.
+
+### Cambiado
+- Componentes migrados a tokens; ajustes de color para cumplir contraste.
+
+---
+
+## [3.1.0] - 2026-12-04
+
+### Cambiado
+- React 19, Vite 8, Vitest 5, jsdom 31, ESLint 10 (configuración plana), pnpm 12.26 y menores al día.
+- Requiere Node >= 22.22.2.
+
+### Eliminado
+- `eslint-plugin-react`, `.eslintrc.cjs` y el `localStorage` simulado de los tests.
+
+---
+
+## [3.0.0] - 2026-12-04
+
+### Cambiado
+- Migración completa a TypeScript estricto.
+- Arquitectura FSD desacoplada: repositorios inyectados y `createAsyncResource`.
+- Renombrado estándar de componentes, funciones y archivos.
+- Deploy con las acciones oficiales de GitHub Pages; pnpm 12.
+
+### Añadido
+- Documentación de software (ARD, ADR, SRS, SDD y guías), plan por fases y cobertura de tests.
+
+### Corregido
+- Doble petición al cargar, error inicial oculto, búsqueda al pasar el cursor y envío con Enter.
+- Accesibilidad (idioma, `main` único, `h1`), modo oscuro, favicon y enlaces muertos.
+- Vulnerabilidad de `zod` (GHSA-mrhx-c7xc-m3w5).
+
+### Eliminado
+- PropTypes, `gh-pages`, enlace "Leer más" y documentación obsoleta.
+
+---
 
 ## [2.1.0] - 2026-04-09
 

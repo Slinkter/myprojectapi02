@@ -1,90 +1,53 @@
-# 👥 UserApp Pro — Enterprise User & Resource Management
+# UserApp Pro
 
-[![React](https://img.shields.io/badge/React-18.3-61DAFB?style=flat&logo=react)](https://react.dev)
-[![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?style=flat&logo=vite)](https://vitejs.dev)
-[![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-2.2-764ABC?style=flat&logo=redux)](https://redux-toolkit.js.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-06B6D4?style=flat&logo=tailwindcss)](https://tailwindcss.com)
-[![Zod](https://img.shields.io/badge/Validation-Zod-3E67B1?style=flat&logo=zod)](https://zod.dev)
-[![Vitest](https://img.shields.io/badge/Testing-Vitest-FCC72B?style=flat&logo=vitest)](https://vitest.dev)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+Buscador de usuarios con su perfil y publicaciones, sobre la API pública [JSONPlaceholder](https://jsonplaceholder.typicode.com). Sirve además como base reutilizable: React + TypeScript con Feature-Sliced Design y un núcleo `src/shared` copiable a otros proyectos.
 
-Aplicación frontend de nivel empresarial para la administración y consulta de directorios de usuarios y publicaciones. Diseñada aplicando **Feature-Sliced Design (FSD)**, principios **Clean Code** y gestión de estado predecible con **Redux Toolkit**.
+## Stack
 
----
+React 19 · TypeScript 6 · Vite 8 · Redux Toolkit 2 · Tailwind CSS 4 · Zod 4 · Vitest 5 · ESLint 10
 
-## 🎯 Características Principales
+## Inicio rápido
 
-- **Directorio Interactivo de Usuarios**: Listado en tiempo real con filtrado rápido y visualización en tarjetas responsivas.
-- **Detalle de Usuario & Perfil Completo**: Consulta de información corporativa, dirección y datos de contacto normalizados.
-- **Feed de Publicaciones Asociadas**: Carga asíncrona de posts vinculados a cada usuario con estados de carga optimizados.
-- **Validación de Esquema con Zod**: Blindaje de modelos de dominio garantizando que los datos de la API cumplan con los contratos tipados.
-- **Gestión de Estado Robusta**: Manejo de acciones asíncronas mediante `createAsyncThunk` y selectores memorizados de Redux Toolkit.
-- **Cobertura de Pruebas**: Suite completa de tests unitarios y de integración con Vitest y React Testing Library.
+Requisitos: Node.js 22.22.2 o superior y pnpm (la versión está fijada en `packageManager`).
 
----
+```bash
+pnpm install
+cp .env.example .env   # opcional
+pnpm dev               # http://localhost:5173/myprojectapi02/
+pnpm check             # lint + tipos + tests + build
+```
 
-## 🛠️ Stack Tecnológico
-
-| Capa | Tecnología | Función |
-| :--- | :--- | :--- |
-| **Framework** | React 18.3 | Arquitectura basada en componentes funcionales y Hooks |
-| **Bundler** | Vite 5.4 | Entorno de desarrollo y construcción optimizada |
-| **Estado Global** | Redux Toolkit | Store centralizado con reducers y thunks normalizados |
-| **Estilos** | Tailwind CSS 3.4 | Sistema de diseño atómico y componentes responsivos |
-| **Validación** | Zod | Validación de datos externos en tiempo de ejecución |
-| **Testing** | Vitest + Testing Library | Pruebas de integración de componentes y reducers |
-
----
-
-## 🏗️ Estructura FSD (Feature-Sliced Design)
+## Estructura
 
 ```text
 src/
-├── app/           # Configuración del Store Redux, Providers y estilos raíz
-├── pages/         # Páginas principales: UserListPage, UserDetailPage
-├── widgets/       # Ensambladores de UI: UserHeader, UserPostsList
-├── features/      # Casos de uso: búsqueda de usuarios, selección y filtrado
-├── entities/      # Dominio de Usuario y Post: slices, mappers y esquemas Zod
-└── shared/        # UI Kit base (botones, inputs, spinners), cliente HTTP y helpers
+  app/        arranque, store, composition root y estilos
+  pages/      pantallas
+  widgets/    composiciones de UI
+  features/   casos de uso (buscar, cargar perfil)
+  entities/   dominio (user, post)
+  shared/     núcleo genérico: HTTP, recurso asíncrono, UI, hooks
+  test/       pruebas
 ```
 
----
+## Documentación
 
-## 🚀 Inicio Rápido
+| Documento | Contenido |
+| --- | --- |
+| [ARD](docs/ARD.md) | Requisitos y vistas de arquitectura |
+| [ADR](docs/adr/) | Decisiones y sus consecuencias |
+| [Design system](docs/DESIGN_SYSTEM.md) | Tokens, componentes y catálogo |
+| [SRS](docs/SRS.md) | Requisitos funcionales y no funcionales |
+| [SDD](docs/SDD.md) | Diseño y contratos |
+| [Convenciones](docs/CONVENTIONS.md) | Nombres, capas, estilo |
+| [Reutilización](docs/REUSE.md) | Cómo llevar el núcleo a otro proyecto |
+| [Desarrollo y deploy](docs/DEVELOPMENT.md) | Scripts, entorno, CI/CD |
+| [Pruebas](docs/TEST_PLAN.md) | Estrategia y cobertura |
+| [Seguridad](docs/SECURITY.md) | Controles y riesgos aceptados |
+| [Plan y progreso](docs/plan/PROGRESS.md) | Fases del último ciclo |
+| [Auditoría](docs/audit/STATUS.md) | Estado de cada hallazgo |
+| [Cambios](CHANGELOG.md) | Historial de versiones |
 
-### Requisitos Previos
-- **Node.js**: v18.0 o superior
-- **pnpm**: v9.0 o superior
+## Licencia
 
-### Instalación y Ejecución
-
-1. **Clonar e instalar dependencias:**
-   ```bash
-   pnpm install
-   ```
-
-2. **Configurar variables de entorno:**
-   ```bash
-   cp .env.example .env
-   ```
-
-3. **Ejecutar en entorno de desarrollo:**
-   ```bash
-   pnpm run dev
-   ```
-
-4. **Ejecutar suite de tests:**
-   ```bash
-   pnpm run test
-   ```
-
-5. **Compilar para producción:**
-   ```bash
-   pnpm run build
-   ```
-
----
-
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia **MIT**. Consulta el archivo `LICENSE` para más detalles.
+[MIT](LICENSE)
